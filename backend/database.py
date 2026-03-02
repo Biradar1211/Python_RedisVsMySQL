@@ -8,7 +8,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 
 # ─── MySQL Connection String ───────────────────────────────────────────
 # Format: mysql+pymysql://username:password@host/database_name
-DATABASE_URL = "mysql+pymysql://root:Inam%404a6@localhost/MRUMRECW"
+DATABASE_URL = "mysql+pymysql://root:chutki%40123@localhost/redis_mysql_demo"
 # Note: '@' in the password is URL-encoded as '%40'
 
 # ─── Create the SQLAlchemy Engine ──────────────────────────────────────
